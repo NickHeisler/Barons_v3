@@ -35,6 +35,10 @@ const CHEAT_PROJECTS = [
   { name: 'Arms Manufacturing Contract',  cls: 'Military',  table: [{r:'2–3',p:300},{r:'4–6',p:200},{r:'7–8',p:100},{r:'9–10',p:-100},{r:'11–12',p:-200}] },
   { name: 'Naval Shipyard Expansion',     cls: 'Military',  table: [{r:'2–4',p:-300},{r:'5–6',p:-100},{r:'7–8',p:100},{r:'9–10',p:300},{r:'11–12',p:500}] },
   { name: 'Advanced Weapons R&D',         cls: 'Military',  table: [{r:'2–4',p:-600},{r:'5–7',p:-200},{r:'8–9',p:0},{r:'10–11',p:500},{r:'12',p:1000}] },
+  { name: 'Sewer Systems',                cls: 'Defensive', table: [{r:'2–4',p:300},{r:'5–6',p:100},{r:'7',p:0},{r:'8–9',p:-100},{r:'10–12',p:-200}] },
+  { name: 'Lumber Mills',                 cls: 'Normal',    table: [{r:'2–5',p:100},{r:'6–9',p:0},{r:'10–12',p:-100}] },
+  { name: 'Skyscraper',                   cls: 'Growth',    table: [{r:'2–4',p:300},{r:'5–7',p:200},{r:'8',p:100},{r:'9–12',p:-400}] },
+  { name: 'Munitions Plant',              cls: 'Military',  table: [{r:'2–8',p:100},{r:'9–12',p:-200}] },
 ];
 const CHEAT_MODIFIERS = [
   { name: 'Structural Advantage',      type: 'Single',       text: 'If payout is positive → +$200.' },

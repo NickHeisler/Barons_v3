@@ -168,6 +168,56 @@ export const PROJECTS = [
     bonusKey: 'advanced_weapons_reroll_if_military_macro_low',
     bonusText: 'If Military Macro, roll again for just this project if adjusted roll is 7 or less.',
   },
+  {
+    id: 'sewer_systems',
+    name: 'Sewer Systems',
+    class: 'Defensive',
+    table: [
+      { min: 2, max: 4, payout: 300 },
+      { min: 5, max: 6, payout: 100 },
+      { min: 7, max: 7, payout: 0 },
+      { min: 8, max: 9, payout: -100 },
+      { min: 10, max: 12, payout: -200 },
+    ],
+    bonusKey: '',
+    bonusText: '',
+  },
+  {
+    id: 'lumber_mills',
+    name: 'Lumber Mills',
+    class: 'Normal',
+    table: [
+      { min: 2, max: 5, payout: 100 },
+      { min: 6, max: 9, payout: 0 },
+      { min: 10, max: 12, payout: -100 },
+    ],
+    bonusKey: '',
+    bonusText: '',
+  },
+  {
+    id: 'skyscraper',
+    name: 'Skyscraper',
+    class: 'Growth',
+    table: [
+      { min: 2, max: 4, payout: 300 },
+      { min: 5, max: 7, payout: 200 },
+      { min: 8, max: 8, payout: 100 },
+      { min: 9, max: 12, payout: -400 },
+    ],
+    bonusKey: '',
+    bonusText: '',
+  },
+  {
+    id: 'munitions_plant',
+    name: 'Munitions Plant',
+    class: 'Military',
+    table: [
+      { min: 2, max: 8, payout: 100 },
+      { min: 9, max: 12, payout: -200 },
+    ],
+    bonusKey: '',
+    bonusText: '',
+  },
 ];
 
 export const MODIFIERS = [
